@@ -11,7 +11,9 @@
 5. Coverage
  - plato
 
-6. 
+6. organizational pattern?
+  - generators slush/yo-man
+
 
 
 
