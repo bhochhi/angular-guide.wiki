@@ -12,7 +12,7 @@
  - plato
 
 6. organizational pattern?
-  - generators slush/yo-man
+  - generators/scaffolding with slush/yeoman
 
 
 
