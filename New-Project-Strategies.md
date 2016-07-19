@@ -1,5 +1,7 @@
 1. Set best practices
  - [Angular 1 style guide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
+ - project structure:
+ 
 2. Unit testing
  - mocha/chai/sinon/karma
 3. End-to-End/aceptance testing
